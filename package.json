@@ -1,0 +1,28 @@
+{
+  "name": "dsh-members",
+  "version": "0.1.0",
+  "description": "Name registry for QQ groups: map member openids (per-group) to people and keep group aliases",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib/**/*",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "qqbot",
+    "members"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "*",
+    "@deepseek-ai/dsh-tools": "*"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

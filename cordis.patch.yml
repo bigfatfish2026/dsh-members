@@ -1,0 +1,6 @@
+# dsh-members — QQ 群成员 / 人名对照表
+- insert:
+    - id: dsh-members
+      name: 'dsh-members'
+      config:
+        dataPath: ~/fatfish/members.json
