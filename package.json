@@ -10,6 +10,11 @@
     "README.md"
   ],
   "license": "MIT",
+  "author": "bigfatfish2026 <bigfatfish2026@163.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bigfatfish2026/dsh-members.git"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh-plugin",
