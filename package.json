@@ -15,6 +15,10 @@
     "type": "git",
     "url": "git+https://github.com/bigfatfish2026/dsh-members.git"
   },
+  "homepage": "https://github.com/bigfatfish2026/dsh-members#readme",
+  "bugs": {
+    "url": "https://github.com/bigfatfish2026/dsh-members/issues"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh-plugin",
